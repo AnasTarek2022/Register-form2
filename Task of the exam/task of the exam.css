@@ -1,0 +1,147 @@
+body {
+    background-color: rgb(237, 231, 231);
+}
+
+.main {
+    width: 60%;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    border-radius: 5px;
+}
+
+.head {
+    background-color: rgb(4, 4, 73);
+    color: white;
+    justify-content: space-between;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+.head nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: space-between;
+    justify-items: end;
+    width: 99%;
+    height: 50px;
+
+}
+
+
+.head nav li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-wrap: wrap;
+    display: inline;
+    justify-content: space-between;
+    
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    font-size: 20px;
+
+}
+a:hover {
+    color: rgb(26, 208, 26);
+    transition: 0.5s ease;
+}
+
+.sign {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.sign img {
+    width: 49%;
+}
+
+.sign h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 45px;
+
+}
+
+.sign p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+.sign-up {
+    padding: 25px;
+}
+
+.sign-up input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    border-radius: 5px;
+    border: #ccc solid;
+}
+
+.sign-up label {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.sign-up button {
+    background-color: rgb(26, 208, 26);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    width: 80%;
+    margin: 15 auto;
+    align-items: center;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+
+}
+.sign-up button:hover {
+    background-color: rgb(4, 73, 4);
+    transform: scale(1.05);
+    transition: 0.5s ease;
+}
+.end{
+    background-color: rgb(4, 4, 73);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.end ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    border-radius: 5px;
+}
